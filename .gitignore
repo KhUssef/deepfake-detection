@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model weights (too large for git — keep locally / on Kaggle)
+*.pth
+*.onnx
+
+# Data & pipeline artifacts
+preprocessed/
+checkpoints/
+figures/
+output/
+dataset_index.csv
+merged_dataset_index.csv
+preprocess_progress.json
+archive*/
+videos/
+
+# Editor / OS
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
